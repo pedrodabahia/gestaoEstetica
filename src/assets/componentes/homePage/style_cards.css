@@ -1,0 +1,52 @@
+.sectionCards{
+    margin-top: 25vw;
+}
+.conteinerCards{
+    width:90vw;
+    height:50vw;
+    border-radius:5vw;
+    display:flex;
+    flex-wrap: wrap;
+    margin: 4vw 5vw;
+    background-color: #ffffff;
+    transition: 0.5s;
+}
+.conteinerCards:hover{
+    box-shadow: 0px 0px 3vw rgb(200,200,200);
+    transition: 0.5s;
+}
+.conteinerCards .icon {
+    background-color: green;
+    width: 15vw;
+    height: 15vw;
+    margin: 5vw 40vw 0vw 5vw;
+    color: white;
+    border-radius:5vw;
+}
+.conteinerCards .icon img{
+    height: 9vw;
+    margin: 3vw 40vw 0vw 3vw;
+    color: white;
+}
+.conteinerCards .total{
+   margin: -5vw 40vw -5vw 5vw;
+   color: #555555;
+}
+.conteinerCards .titulo{
+    margin: 0vw 0vw 0vw 5vw;
+    width: 60vw;
+    color: #777777;
+    font-weight: 600;
+}
+.conteinerCards .comparativo{
+    color: green;
+    background-color: rgb(100,250,200);
+    text-align: center;
+    margin: 5vw 0vw 0vw 12vw;
+    border-radius: 2vw;
+    height: 5vw;
+    width: 12vw;
+}
+.conteinerCards .comparativo p{
+    margin: 0;
+}
